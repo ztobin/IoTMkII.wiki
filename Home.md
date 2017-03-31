@@ -17,4 +17,5 @@ The entertainment_center, fresh_tomatoes, and media files must all be located to
 
 To use, simply execute the entertainment_center.py file. 
 This may be done by running the file from a Python editor, or by opening Python on a command line in the folder with these files and entering
-'>>> python entertainment_center.py'
+
+    >>> python entertainment_center.py
